@@ -5,7 +5,7 @@ export const photos = Array.from({ length: 40 }, (_, index) => {
   const formattedId = String(id).padStart(3, '0');
   return {
     id: id,
-    url: `/src/assets/images/${formattedId}.jpg`,
+    url: `/images/${formattedId}.jpg`,
     title: `Memory #${formattedId}`,
     description: `Khoảnh khắc tuyệt vời ngày ấy.`
   };
