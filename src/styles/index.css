@@ -1,0 +1,21 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Reset toàn bộ mặc định của trình duyệt */
+body, html, #root {
+  margin: 0;
+  padding: 0;
+  width: 100vw;
+  height: 100vh;
+  overflow: hidden; /* Tuyệt đối không có thanh cuộn */
+  background-color: #050510;
+  overscroll-behavior: none; /* Chặn pull-to-refresh trên mobile */
+  touch-action: none;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Ẩn con trỏ chuột khi không cần thiết để tăng tính điện ảnh (tùy chọn) */
+.cursor-none {
+  cursor: none;
+}

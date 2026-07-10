@@ -1,0 +1,20 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Reset toàn bộ mặc định của trình duyệt */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html, body, #root {
+  width: 100vw;
+  /* Dùng dvh thay vì vh để full màn hình chuẩn trên cả trình duyệt mobile (tránh bị thanh URL che) */
+  height: 100dvh; 
+  overflow: hidden; /* Chặn thanh cuộn */
+  background-color: #050510;
+  overscroll-behavior: none; /* Chặn pull-to-refresh trên mobile */
+  touch-action: none;
+}
