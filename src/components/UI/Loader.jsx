@@ -73,7 +73,7 @@ export default function Loader({ onStart }) {
           
           {/* Đã thêm class "text-center" vào dòng dưới */}
           <p className="text-center text-xs uppercase tracking-[0.4em] text-white/50 mt-4 pointer-events-none">
-            Chạm vào ngôi sao hy vọng cuối của anh nha 
+            Chẳng biết gọi là gì nữa nhưng cứ nhấp vào ngôi sao nha 
           </p>
         </div>
       )}

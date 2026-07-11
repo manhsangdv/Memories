@@ -29,7 +29,7 @@ export default function UIOverlay({ selectedPhoto, onClose }) {
             textShadow: '2px 4px 8px rgba(0,0,0,1)' 
           }}
         >
-          Anh đã vui vì hận em lắm, nhưng chữ hận bé quá không bằng chữ thương. Anh đã bật cười khi biết những chuyện em làm với anh, nhưng giờ anh lại bật khóc vì những cảnh vật cứ tua đi tua lại trong đầu mình. Anh không biết gọi tên cảm xúc này là gì, chỉ biết rằng nó đau đến mức mọi thứ trong mình lại nhức nhói. Trái tim nặng trĩu đến mắc điều duy nhất anh muốn là được khóc. Anh muốn bản thân thôi suy nghĩ nhưng không biết làm thế nào thì lòng mình mới nhẹ đi nữa.
+          Anh đã vui vì hận em lắm, nhưng chữ hận bé quá không bằng chữ thương. Anh đã bật cười khi biết những chuyện em làm với anh, nhưng giờ anh lại bật khóc vì những cảnh vật cứ tua đi tua lại trong đầu mình. Anh không biết gọi tên cảm xúc này là gì, chỉ biết rằng nó đau đến mức mọi thứ trong mình lại nhức nhói. Trái tim nặng trĩu đến mắc điều duy nhất anh muốn là được khóc. Anh muốn bản thân thôi suy nghĩ nhưng không biết làm thế nào thì lòng mình mới nhẹ đi nữa. Và anh sẽ tội nghiệp lắm khi xó xỉnh nào cũng có kỉ niệm với em...
         </p>
         
         <button
@@ -48,7 +48,7 @@ export default function UIOverlay({ selectedPhoto, onClose }) {
             textShadow: '2px 4px 8px rgba(0,0,0,1)' 
           }}
         >
-           Hoa sưa ở chùa Trấn Quốc đã nở trắng rồi.
+           HOA SƯA Ở CHÙA TRẤN QUỐC ĐÃ NỞ TRẮNG TRỜI RỒI
         </p>
       </div>
 
