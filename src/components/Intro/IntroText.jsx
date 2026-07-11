@@ -37,7 +37,7 @@ export default function IntroText({ onComplete }) {
   return (
     <div className="intro-container absolute inset-0 z-40 flex flex-col items-center justify-center bg-black/40 text-white font-serif select-none pointer-events-none">
       <h1 className="intro-title text-3xl md:text-5xl uppercase font-light tracking-[0.4em] text-center filter drop-shadow-[0_0_10px_rgba(255,255,255,0.3)]">
-        Our Universe
+        Our Memories
       </h1>
       <p className="intro-subtitle text-xs md:text-sm tracking-[0.2em] italic font-light opacity-60 mt-4 text-center">
         Nhớ chạm vào ảnh em nhé...

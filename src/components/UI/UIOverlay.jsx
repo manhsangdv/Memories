@@ -29,7 +29,7 @@ export default function UIOverlay({ selectedPhoto, onClose }) {
             textShadow: '2px 4px 8px rgba(0,0,0,1)' 
           }}
         >
-          "Nếu em cần người tốt hơn anh sẽ cố gắng tốt hơn, nhưng nếu em cần người khác anh sẽ không thể làm được mất."
+          Anh đã vui vì hận em lắm, nhưng chữ hận bé quá không bằng chữ thương. Anh đã bật cười khi biết những chuyện em làm với anh, nhưng giờ anh lại bật khóc vì những cảnh vật cứ tua đi tua lại trong đầu mình. Anh không biết gọi tên cảm xúc này là gì, chỉ biết rằng nó đau đến mức mọi thứ trong mình lại nhức nhói. Trái tim nặng trĩu đến mắc điều duy nhất anh muốn là được khóc. Anh muốn bản thân thôi suy nghĩ nhưng không biết làm thế nào thì lòng mình mới nhẹ đi nữa.
         </p>
         
         <button
@@ -48,7 +48,7 @@ export default function UIOverlay({ selectedPhoto, onClose }) {
             textShadow: '2px 4px 8px rgba(0,0,0,1)' 
           }}
         >
-          Tình yêu ban đầu lúc nào cũng đẹp cả, chỉ là thời gian làm nó phai mòn thôi. Anh vẫn mong rằng cái gì hư thì mình sẽ cố gắng sửa, anh mong là em sẽ không bỏ cuộc với anh. Em hãy dành thời gian suy nghĩ, anh vẫn sẽ đợi lời phản hồi từ em, yêu dấu nhé!
+           Hoa sưa ở chùa Trấn Quốc đã nở trắng rồi.
         </p>
       </div>
 
